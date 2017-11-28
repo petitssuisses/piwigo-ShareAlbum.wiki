@@ -1,5 +1,8 @@
 Welcome to the piwigo-ShareAlbum wiki!
 
+# About
+ShareAlbum is a [Piwigo](http://www.piwigo.org) plugin
+
 # How to use the plugin
 The Share Album plugin is intended to be very easy to use and provide a quick way to generate a shared URL link.
 Use the new Share function available on private albums (for users with at least an administrator role).
