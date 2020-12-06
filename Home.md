@@ -14,3 +14,9 @@ From this function, you can :
 * Copy share URL to clipboad
 * Regenerate the unique URL
 * Cancel an active share
+
+# FAQ
+* **The SharedAlbum configuration page does not show any album to share**
+
+_The albums that can be shared through the plugin are the Private ones, which contains images within this album._
+_Please check that you have "Private Albums" in the Piwigo Administration aera, section Albums > Properties_
