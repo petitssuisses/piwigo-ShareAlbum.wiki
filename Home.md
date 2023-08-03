@@ -21,7 +21,7 @@ From this function, you can :
 _The albums that can be shared through the plugin are the Private ones, which contains images within this album._
 _Please check that you have "Private Albums" in the Piwigo Administration aera, section Albums > Properties_
 
-* **When running behind a reverse proxy, links are still using http:// instead of https://
+* **When running behind a reverse proxy, links are still using http:// instead of https://**
 (for a NGINX reverse proxy server)
 Add the following to the config file:
 
